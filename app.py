@@ -1,7 +1,7 @@
 import requests
 import os 
-
 from dotenv import load_dotenv
+
 
 load_dotenv()
 
@@ -19,7 +19,5 @@ params = {
 }
 
 response = requests.get(url, headers = header, params = params)
+response.raise_for_status()
 results = response.json().get("results", [])
-print(results)
-
-
