@@ -1,0 +1,60 @@
+station,sensor_id,pollutant,concentration,AQI
+Kathmandu Institute of Applied Sciences (KIAS),12914045,pm25,105.9,186
+Gaushala Chowk (SC-01) - GD Labs,14153358,pm25,131.5,207
+Lagankhel (SC - 05) - GD Labs,14272754,pm25,47.1,130
+Sifal(SC-03)- GD Labs,14975414,pm25,152.4,228
+Lamtangil (SC-04)- GD Labs,14976381,pm25,110.2,189
+Nakhipot (SC-08) - GD Labs,14153373,pm25,127.4,203
+Sunakothi (SC - 06) - GD Labs,14153363,pm25,86.2,173
+Taudaha (SC - 09) - GD Labs,14153378,pm25,94.4,178
+Bharatpur Ward no 27 office Meghauli,14153458,pm25,70.1,161
+Hetauda Udhyog Sang Office (CEN-SR-18),14171644,pm25,94.8,179
+Shantichowk (SC-11) - GD Labs,14327494,pm25,125.0,200
+Gothatar (SC-12) - GD Labs,14327776,pm25,104.8,186
+Gokarneshwor (SC-13) - GD Labs,14335684,pm25,131.8,207
+ Dhangadhdi Sub-metropolitan City Office,14355143,pm25,52.5,143
+Dhangadhi Sub-metropolitan Ward 8,14355424,pm25,71.8,162
+Mahankal (SC-16) - GD Labs,14362965,pm25,134.2,210
+Tarakeswor (SC-14)-GD Labs,14363840,pm25,149.6,225
+Golfutar (SC- 17) - GD Labs,14363845,pm25,140.3,216
+Tankeshwor (SC- 18) - GD Labs,14363850,pm25,148.6,224
+Teku Ward 12 (SC - 20) - GD Labs ,14415608,pm25,135.4,211
+Ramkot (SC - 10) - GD Labs,14365294,pm25,138.0,213
+Sundarighat (SC-23) - GD Labs,14371768,pm25,1.0,6
+Kritipur Ward 3 (SC-25) - GD Labs,14372571,pm25,102.2,184
+Tyanglaphat (SC - 21) - GD Labs,14372566,pm25,109.3,189
+Sanepa (SC - 22) - GD Labs,14372847,pm25,138.2,214
+Balaju (SC-26)- GD Labs,14372576,pm25,130.7,206
+" Bhaluwang, Dang",14374446,pm25,24.3,79
+ Birendranagar Municipality,14378957,pm25,46.0,127
+ Siddharthanagar Municipality City Office Ward No. 5,14382199,pm25,189.4,264
+ Pokhara Metropolitan City Ward No. 7 Office,14390316,pm25,71.0,162
+Birendranagar Ward 12 Sahakari Chowk,14476519,pm25,52.4,143
+" Shree Vindhyavasini Secondary School, Pokhara",14548529,pm25,26.3,83
+Sitapaila (SC-30) - GD Labs,14564638,pm25,124.0,199
+Tokha (SC-31) - GD Labs,14565153,pm25,129.4,205
+Imadol(SC-27)- GD Labs,14565158,pm25,134.9,210
+Tokha (SC - 32) - GD Labs,14565678,pm25,160.0,235
+ Birgunj Metropolitan City Ward No 25,14573146,pm25,131.8,207
+Kadhaghari (SC-42)-GD Labs,14623361,pm25,133.5,209
+Jadibuti (SC-35)-GD Labs,14659111,pm25,156.4,232
+ Birgunj Metropolitan City Office,14675083,pm25,176.5,252
+ Janakpurdham Sub-metropolitian City Office,14727142,pm25,235.7,321
+Biratnagar metropolitan city office ,14717154,pm25,164.8,240
+Khokana (SC-41)-GD Labs,14718256,pm25,80.3,168
+Kupondole (SC-40)-GD Labs,14718801,pm25,140.5,216
+Mid Baneshwor (SC-39)-GD Labs,14719352,pm25,149.5,225
+Ranibari (SC-43)-GD Labs,14720442,pm25,158.8,234
+Biratnagar Metropolitan City ward no 9 Office,14731541,pm25,185.6,261
+"Haugal Ganesh Temple, Patan Durbar Square",14793466,pm25,149.2,224
+"Janakpurdham SMC-08, Janaki Eye Hospital",14793988,pm25,84.5,171
+Bharatpur Ward 02,14869287,pm25,84.3,171
+Tripureshowr (SC-24)- GD Labs,14974921,pm25,126.1,202
+Bagdol,15374668,pm25,91.5,176
+"FHI-OU-09: Lumbini Provincial Hospital, BSMC",16679663,pm25,46.4,128
+FHI-OU-07: BSMC Ward No. 18 Office,16708037,pm25,93.5,178
+"FHI-OU-05: Nayagaun Secondary School, BSMC",16888522,pm25,91.6,176
+Sainamaina Municipality Ward No. 10,16930311,pm25,85.4,172
+Kalika Manavgyan Secondary School,16937733,pm25,55.0,149
+FHI-OU-02: Sainamaina Municipal Hospital,16981575,pm25,81.3,169
+Farsidol Brick Industry Area,17218761,pm25,69.5,161
